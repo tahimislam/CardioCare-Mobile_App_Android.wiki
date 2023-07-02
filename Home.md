@@ -34,7 +34,7 @@ These features aim to provide a simple, attractive, and intuitive experience for
 
 ## Task Distributions
 
-### We collaboratively work on this project. [Here](https://github.com/users/tahimislam/projects/1) is the work distribution.
+We collaboratively work on this project. [Here](https://github.com/users/tahimislam/projects/1) is the work distribution.
 
 ## Important Links
 
