@@ -8,7 +8,7 @@
 |---------------------------------|---------------------------------|
 | Md. Mainul Islam                        | Md. Robiul Islam                       |
 | Roll: 1907097                          | Roll: 1907101                          |
-| GitHub Profile: [Tahim](https://github.com/tahimislam) | GitHub Profile: [Robiul](https://github.com/tahimislam) |
+| GitHub Profile: [Tahim](https://github.com/tahimislam) | GitHub Profile: [Robiul](https://github.com/robiulislam99) |
 
 
 
