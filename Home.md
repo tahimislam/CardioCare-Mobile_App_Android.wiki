@@ -33,7 +33,8 @@ These features aim to provide a simple, attractive, and intuitive experience for
 
 
 ## Task Distributions
-Specify how tasks and responsibilities are distributed among team members. You can provide a breakdown of different modules or components of the app and assign them to specific team members.
+
+### We collaboratively work on this project. [Here](https://github.com/users/tahimislam/projects/1) is the work distribution.
 
 ## Important Links
 Include any important links related to your project, such as the main project repository, issue tracker, project management board, or any external resources that are relevant to the project's development.
