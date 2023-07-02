@@ -1,9 +1,8 @@
 # Welcome to the CardioCare wiki!
 
-
 ## Team Members
 
-|<img src="https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148" alt="Member 1" width="400" height="400"> | <img src="https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/9d9c1711-6bef-40a6-98bd-025329536421" alt="Member 2" width="400" height="400">|
+|<img src="https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148" alt="Member 1" width="400" height="400"> | <img src="https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/24aa47ee-fd51-44b9-b58a-3131f673ef8a" alt="Member 2" width="400" height="400">|
 |---------------------------------|---------------------------------|
 | Md. Mainul Islam                        | Md. Robiul Islam                       |
 | Roll: 1907097                          | Roll: 1907101                          |
