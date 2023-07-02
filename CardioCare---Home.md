@@ -1,15 +1,16 @@
 # Welcome to the CardioCare wiki!
 
-
-## Table of Contents
-- [Team Members](#team-members)
-- [Project Problem Description](#project-problem-description)
-- [Project Features](#project-features)
-- [Task Distributions](#task-distributions)
-- [Important Links](#important-links)
-
 ## Team Members
-List the members of your project team along with their roles and responsibilities.
+
+| ![IMG_20220728_232153](https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148) | ![IMG_20220728_232153](https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148)
+|---------------------------------|---------------------------------|
+| Md. Mainul Islam                        | Md. Robiul Islam                       |
+| Roll: 1907097                          | Roll: 1907101                          |
+| GitHub Profile: [Tahim](https://github.com/tahimislam) | GitHub Profile: [Robiul](https://github.com/tahimislam) |
+
+
+
+
 
 ## Project Problem Description
 Provide a detailed description of the problem your project aims to solve. Explain the need for a cardiac recorder app and the benefits it offers to users.
