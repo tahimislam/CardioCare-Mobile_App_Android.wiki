@@ -11,7 +11,7 @@
 
 ## Project Problem Description
 
-[Click here to view the problem description](Project-Problem-Description)
+Click [here](Project-Problem-Description) to view the problem description.
 
 
 ## Project Features
