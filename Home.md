@@ -15,7 +15,22 @@
 
 
 ## Project Features
-Outline the main features of your cardiac recorder app. Describe each feature and its functionality in detail. You can refer to the Features section in the initial response for inspiration.
+
+The **CardioCare** app includes the following features:
+
+- User registration and login functionality with phone OTP verification.
+- Ability to store and display blood pressure-related data.
+- Record page to add new measurements, including date, time, systolic pressure, diastolic pressure, heart rate, and comment.
+- Edit and update existing measurement details.
+- Delete measurements from the record.
+- Highlight or flag unusual blood pressure.
+- Display a list of measurements, showing the date, systolic pressure, diastolic pressure, and heart rate.
+- User-friendly interface to ensure proper data entry and prevent illegal values.
+- Persistent storage to ensure data is not lost when exiting or stopping the app.
+- A splash screen for app decoration.
+
+These features aim to provide a simple, attractive, and intuitive experience for users to monitor and track their blood pressure and heart rate data.
+
 
 ## Task Distributions
 Specify how tasks and responsibilities are distributed among team members. You can provide a breakdown of different modules or components of the app and assign them to specific team members.
