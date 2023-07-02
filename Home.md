@@ -1,8 +1,10 @@
 # Welcome to the CardioCare wiki!
 
+<!--![IMG_20220728_232153](https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148) -->
+
 ## Team Members
 
-| ![IMG_20220728_232153](https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148) | ![IMG_20220728_232153](https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148)
+|<img src="https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148" alt="Member 1" width="400" height="400"> | <img src="https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148" alt="Member 2" width="400" height="400">|
 |---------------------------------|---------------------------------|
 | Md. Mainul Islam                        | Md. Robiul Islam                       |
 | Roll: 1907097                          | Roll: 1907101                          |
@@ -13,7 +15,8 @@
 
 
 ## Project Problem Description
-Provide a detailed description of the problem your project aims to solve. Explain the need for a cardiac recorder app and the benefits it offers to users.
+
+
 
 ## Project Features
 Outline the main features of your cardiac recorder app. Describe each feature and its functionality in detail. You can refer to the Features section in the initial response for inspiration.
