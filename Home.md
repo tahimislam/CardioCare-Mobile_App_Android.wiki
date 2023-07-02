@@ -41,7 +41,7 @@ These features aim to provide a simple, attractive, and intuitive experience for
 - [Home](Home)
 - [UML Diagram](UML-Diagram)
 - [UI MockUps](UI-MockUps)
-- [StroyBook](StroyBook)
+- [StoryBook](StoryBook)
 - [Final Project Demo Video](Final-Project-Demo)
 - [Testing Demo](Testing-Video)
 
