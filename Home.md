@@ -43,6 +43,7 @@ We collaboratively work on this project. [Here](https://github.com/users/tahimis
 - [UI MockUps](UI-MockUps)
 - [StoryBook](StoryBook)
 - [Final Project Demo Video](Final-Project-Demo)
+- [JavaDoc Files](JavaDocs)
 - [Testing Demo](Testing-Video)
 
 
