@@ -1,5 +1,11 @@
 # Welcome to the CardioCare wiki!
 
+## CardioCare
+
+<br>
+
+CardioCare is a user-friendly Android app that allows individuals to easily track and monitor their blood pressure and heart rate data. The app enables users to record measurements, view a list of records, edit existing entries, and highlight unusual blood pressures. With a focus on simplicity and convenience, CardioCare ensures proper data entry and persistent storage for a seamless user experience.
+
 ## Team Members
 
 |<img src="https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/f27f67eb-3095-45b0-ae75-3e7787f97148" alt="Member 1" width="400" height="400"> | <img src="https://github.com/tahimislam/CardioCare-Mobile_App_Android/assets/66324297/24aa47ee-fd51-44b9-b58a-3131f673ef8a" alt="Member 2" width="400" height="400">|
